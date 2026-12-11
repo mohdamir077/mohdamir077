@@ -1,12 +1,12 @@
 # SEO Ninja tools: project showcase
 
-[SEO Ninja](https://www.seoninja.com/) is a full-service digital marketing and SEO agency based in Palm Harbor, Florida. Alongside client work, the team publishes **25 free web tools** at [seoninja.com/tools](https://www.seoninja.com/tools/) for SEO, AI search, content, paid search and e-commerce.
+[SEO Ninja](https://www.seoninja.com/) is a full-service digital marketing and SEO agency based in Palm Harbor, Florida, that grew out of [Plaxonic Technologies](https://www.plaxonic.com/). Alongside client work, the team publishes **25 free web tools** at [seoninja.com/tools](https://www.seoninja.com/tools/) for SEO, AI search, content, paid search and e-commerce.
 
 **How to read this page**
 
 - **Key features** are summarised from each tool's own page on seoninja.com.
 - **Platform:** all tools run as web apps on seoninja.com, which is a WordPress site. Each tool page identifies itself as a WordPress page with `SoftwareApplication`/`WebApplication` structured data. Nothing beyond that is claimed about their internal stack.
-- **Source code:** only the Website SEO Analysis Tool has a public repository. The others are proprietary web applications.
+- **Source code:** all tools are proprietary web applications. The Website SEO Analysis Tool has a GitHub repository, which is currently private.
 - **Repository?** gives a recommendation on whether the tool would benefit from its own repository.
 
 Last reviewed: December 2026.
@@ -21,7 +21,7 @@ Last reviewed: December 2026.
 - **Key features:** 43 checks across On-Page, Technical, Content, Performance, Security and AI Search & AEO; weighted scoring; shareable reports; PDF export.
 - **Audience:** site owners, marketers and agencies needing a fast technical and on-page check.
 - **Technology (verified from source):** WordPress plugin in PHP 8.1+; vanilla JavaScript front end; dompdf; optional Google PageSpeed Insights API.
-- **Source:** ✅ Public: [mohdamir077/website-seo-analysis-tool](https://github.com/mohdamir077/website-seo-analysis-tool) (GPL-2.0-or-later).
+- **Source:** Private repository (`website-seo-analysis-tool`, GPL-2.0-or-later); not publicly available at the moment.
 
 ### AI Search Readiness Checker
 - **Live:** https://www.seoninja.com/tools/ai-search-readiness-checker/
@@ -198,7 +198,7 @@ Last reviewed: December 2026.
 
 | Status | Tools |
 |---|---|
-| Public repository | Website SEO Analysis Tool |
+| Has a repository (private for now) | Website SEO Analysis Tool |
 | Strong open-source candidates (self-contained logic, useful to developers) | AI Search Readiness Checker, Schema Markup Generator, SERP Simulator, Keyword Cannibalization Checker, Orphan Page Checker, XML Sitemap Generator, SEO Forecasting Tool |
 | Better as showcase entries (depend on hosted AI or third-party data, or are simple calculators) | All others |
 

@@ -1,33 +1,42 @@
 # Hi, I'm Mohd Amir
 
-**Senior Digital Marketing Analyst at [SEO Ninja](https://www.seoninja.com/)**, building practical tools where SEO, AI search and web development meet.
+**Senior Digital Marketing Analyst at [Plaxonic Technologies](https://www.plaxonic.com/)**, working on **[SEO Ninja](https://www.seoninja.com/)**. I combine SEO, content strategy, performance marketing and analytics with building the tools that put them into practice.
 
-At SEO Ninja, a digital marketing and SEO agency, I work on the free tools we publish at **[seoninja.com/tools](https://www.seoninja.com/tools/)**. They're built for marketers, site owners and agencies who want clear answers in plain language: why a page isn't ranking, what to fix first, and how ready a site is for AI-driven search.
+SEO Ninja is the digital marketing and SEO agency that grew out of Plaxonic Technologies. I work on the free tools it publishes at **[seoninja.com/tools](https://www.seoninja.com/tools/)**. They're for marketers, site owners and agencies who want clear answers in plain language: why a page isn't ranking, what to fix first, and how ready a site is for AI-driven search.
+
+## At a glance
+
+- **25 free marketing tools** live on seoninja.com, across SEO audits, AI search, content, paid search, forecasting and e-commerce
+- **Website SEO Analyzer** in production: 43 checks across 6 weighted categories, with A–F grading and PDF reports
+- An early focus on **AI search optimisation (AEO and GEO)**: how sites get found, cited and recommended by AI assistants and AI Overviews
 
 ## What I work on
 
-- **SEO auditing and automation**: tools that turn crawl, markup and header data into prioritised, actionable fixes
+- **SEO strategy and auditing**: technical, on-page and content audits turned into prioritised, plain-language fix plans
 - **AI search (AEO and GEO)**: AI crawler access, `llms.txt`, answer-ready content and structured data for AI Overviews and LLM citations
-- **AI-powered marketing tools**: strategy generators, assistants and content utilities
-- **Marketing analytics and forecasting**: traffic, ROI, ad-spend and conversion modelling
-- **Web application development**: WordPress plugins and interactive browser tools
+- **Content strategy**: topic and keyword planning, internal linking and cannibalisation analysis
+- **Performance marketing**: Google Ads forecasting, conversion rate analysis and budget planning
+- **Marketing analytics and forecasting**: traffic, ROI, ad-spend and conversion modelling that supports business cases
+- **Marketing tool development**: WordPress plugins and interactive web tools that automate repetitive analysis
 
 ## Featured project
 
-### [Website SEO Analysis Tool](https://github.com/mohdamir077/website-seo-analysis-tool)
+### Website SEO Analysis Tool · [Try it live](https://www.seoninja.com/tools/free-seo-analysis/)
 
-The WordPress plugin behind SEO Ninja's **[Free SEO Analysis](https://www.seoninja.com/tools/free-seo-analysis/)** tool. It audits any URL with **43 checks** across six weighted categories (On-Page, Technical, Content, Performance, Security, AI Search & AEO). It returns a score out of 100 with an A–F grade, a Priority Fix Guide, shareable reports and PDF export.
+The WordPress plugin behind SEO Ninja's **Free SEO Analysis** tool. It audits any URL with **43 checks** across six weighted categories: On-Page, Technical, Content, Performance, Security, and AI Search & AEO. It returns a score out of 100 with an A–F grade, a Priority Fix Guide, shareable reports and PDF export.
 
 `PHP` · `WordPress` · `JavaScript` · `dompdf` · `PageSpeed Insights API`
 
+_The source repository is currently private._
+
 ## SEO Ninja tools
 
-Free web tools I work on with the SEO Ninja team. They run on [seoninja.com](https://www.seoninja.com/tools/) and are proprietary web apps, except where a repository is linked.
+Free web tools I work on with the SEO Ninja team. They run on [seoninja.com](https://www.seoninja.com/tools/) as proprietary web apps.
 
 | Tool | What it does |
 |---|---|
 | **Audit and analysis** | |
-| [Free SEO Analysis](https://www.seoninja.com/tools/free-seo-analysis/) | Page-level SEO audit: 40+ checks, score and grade, fix plan · [source](https://github.com/mohdamir077/website-seo-analysis-tool) |
+| [Free SEO Analysis](https://www.seoninja.com/tools/free-seo-analysis/) | Page-level SEO audit: 40+ checks, score and grade, fix plan |
 | [AI Search Readiness Checker](https://www.seoninja.com/tools/ai-search-readiness-checker/) | Audits SEO, AEO, GEO, schema and E-E-A-T signals for AI search |
 | [Local SEO Analysis](https://www.seoninja.com/tools/local-seo-analysis/) | Local ranking issues and NAP consistency |
 | [Google Business Profile Audit](https://www.seoninja.com/tools/google-business-profile-audit/) | Optimisation opportunities for a Business Profile |
@@ -68,5 +77,6 @@ More detail on each tool: **[SEO-NINJA-TOOLS.md](SEO-NINJA-TOOLS.md)**
 
 ## Connect
 
-- Website: [seoninja.com](https://www.seoninja.com/)
+- SEO Ninja: [seoninja.com](https://www.seoninja.com/)
 - Free tools: [seoninja.com/tools](https://www.seoninja.com/tools/)
+- Plaxonic Technologies: [plaxonic.com](https://www.plaxonic.com/)
